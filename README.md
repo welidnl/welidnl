@@ -3,7 +3,7 @@
 I'm moving from IT support into DevOps, and I learn best by building things.
 
 ## What I'm working on
-- **Genea on AWS**: Taking the Genea app from a Docker image in ECR to a live deployment on ECS Fargate, behind an Application Load Balancer with HTTPS (ACM) and DNS through Route 53. I'm building out the AWS platform around it as I go, including networking, security groups and health checks, and working towards automating it all with Terraform and GitHub Actions.
+- **[Genea on AWS](https://github.com/welidnl/ECS-Project)**: Taking the Genea app from a Docker image in ECR to a live deployment on ECS Fargate, behind an Application Load Balancer with HTTPS (ACM) and DNS through Route 53. I'm building out the AWS platform around it as I go, including networking, security groups and health checks, and working towards automating it all with Terraform and GitHub Actions.
 - **CI/CD pipelines**: Building and improving GitHub Actions workflows that lint, build, test and deploy.
 
 ## What I've made
